@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:omny="https://omny.fm/rss-extensions" version="2.0"><channel><omny:organizationId>c292b3ac-094e-4616-a956-a99800ed54e9</omny:organizationId>
+    <omny:networkId>0af01a7e-7f53-44ea-a75e-ab9800f4e3a2</omny:networkId>
+    <omny:programId>8d49070f-a16f-4d1d-bd1c-abb1007fad57</omny:programId>
+    <omny:playlistId>a539d8fd-7e62-4090-a8ac-abb1007fad5b</omny:playlistId>
+    <language>nl</language>
+    <title>Waarom? Daarom! – extra afleveringen 3/3</title>
+    <link>https://qmusic.be/</link>
+    <description>Waarom is de lucht blauw? Waarom kunnen schepen drijven? Waarom spreken we niet allemaal dezelfde taal? Alle kinderen gaan door een waarom-fase. Ouders, leerkrachten, tantes en nonkels zitten met de handen in het haar. Ze hebben geen idee wat ze moeten antwoorden. Daarom schakelen Maarten &amp; Dorothee elke week de hulp in, van de man die alle antwoorden in zich heeft: Lieven Scheire. Aangepaste Yoto-feed met extra afleveringen, deel 1 van 3. Aangepaste Yoto-feed met extra afleveringen, deel 2 van 3. Aangepaste Yoto-feed met extra afleveringen, deel 3 van 3.</description>
+    <itunes:type>episodic</itunes:type>
+    <itunes:summary>Waarom is de lucht blauw? Waarom kunnen schepen drijven? Waarom spreken we niet allemaal dezelfde taal? Alle kinderen gaan door een waarom-fase. Ouders, leerkrachten, tantes en nonkels zitten met de handen in het haar. Ze hebben geen idee wat ze moeten antwoorden. Daarom schakelen Maarten &amp; Dorothee elke week de hulp in, van de man die alle antwoorden in zich heeft: Lieven Scheire.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>DPG Media</itunes:name>
+      <itunes:email>dpgmedia.podcast@dpgmedia.nl</itunes:email>
+    </itunes:owner>
+    <itunes:author>Qmusic</itunes:author>
+    <copyright>2026 Qmusic</copyright>
+    <itunes:explicit>clean</itunes:explicit>
+    <itunes:category text="Science">
+      <itunes:category text="Natural Sciences" />
+    </itunes:category>
+    <itunes:category text="Education" />
+    <itunes:category text="Society &amp; Culture" />
+    <itunes:image href="https://www.omnycontent.com/d/playlist/c292b3ac-094e-4616-a956-a99800ed54e9/8d49070f-a16f-4d1d-bd1c-abb1007fad57/a539d8fd-7e62-4090-a8ac-abb1007fad5b/image.jpg?t=1650376704&amp;size=Large" />
+    <image>
+      <url>https://www.omnycontent.com/d/playlist/c292b3ac-094e-4616-a956-a99800ed54e9/8d49070f-a16f-4d1d-bd1c-abb1007fad57/a539d8fd-7e62-4090-a8ac-abb1007fad5b/image.jpg?t=1650376704&amp;size=Large</url>
+      <title>Waarom? Daarom!</title>
+      <link>https://qmusic.be/</link>
+    </image>
+    <item>
+      <title>S1E2: Waarom spreken we niet allemaal dezelfde taal?</title>
+      <itunes:title>Waarom spreken we niet allemaal dezelfde taal?</itunes:title>
+      <description>&lt;p&gt;De vraag deze week komt van Thomas. Zijn mama Heidi heeft die ingestuurd.&lt;/p&gt;&lt;p&gt;See &lt;a href="https://omnystudio.com/listener"&gt;omnystudio.com/listener&lt;/a&gt; for privacy information.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;De vraag deze week komt van Thomas. Zijn mama Heidi heeft die ingestuurd.&lt;/p&gt;&lt;p&gt;See &lt;a href="https://omnystudio.com/listener"&gt;omnystudio.com/listener&lt;/a&gt; for privacy information.&lt;/p&gt;</content:encoded>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:author>Qmusic</itunes:author>
+      <itunes:image href="https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/8d49070f-a16f-4d1d-bd1c-abb1007fad57/8ea9cb88-5447-4108-ac86-abb10084ac35/image.jpg?t=1588579387&amp;size=Large" />
+      <media:content url="https://traffic.omny.fm/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/8d49070f-a16f-4d1d-bd1c-abb1007fad57/8ea9cb88-5447-4108-ac86-abb10084ac35/audio.mp3?utm_source=Podcast&amp;in_playlist=a539d8fd-7e62-4090-a8ac-abb1007fad5b&amp;t=1588579439" type="audio/mpeg">
+        <media:player url="https://omny.fm/shows/waarom-daarom/waarom-spreken-we-niet-allemaal-dezelfde-taal/embed?media=Audio" />
+      </media:content>
+      <media:content url="https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/8d49070f-a16f-4d1d-bd1c-abb1007fad57/8ea9cb88-5447-4108-ac86-abb10084ac35/image.jpg?t=1588579387&amp;size=Large" type="image/jpeg" />
+      <guid isPermaLink="false">dbb50017d6b641ef83bc80e39062343b</guid>
+      <omny:clipId>8ea9cb88-5447-4108-ac86-abb10084ac35</omny:clipId>
+      <pubDate>Fri, 14 Dec 2018 06:39:35 +0000</pubDate>
+      <itunes:duration>358</itunes:duration>
+      <enclosure url="https://traffic.omny.fm/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/8d49070f-a16f-4d1d-bd1c-abb1007fad57/8ea9cb88-5447-4108-ac86-abb10084ac35/audio.mp3?utm_source=Podcast&amp;in_playlist=a539d8fd-7e62-4090-a8ac-abb1007fad5b&amp;t=1588579439" length="5795228" type="audio/mpeg" />
+      <link>https://omny.fm/shows/qmusicbe/waarom-spreken-we-niet-allemaal-dezelfde-taal</link>
+    </item>
+    <item>
+      <title>S1E1: Waarom worden sommige diertjes in een eitje geboren en andere niet?</title>
+      <itunes:title>Waarom worden sommige diertjes in een eitje geboren en andere niet?</itunes:title>
+      <description>&lt;p&gt;Deze week komt de vraag van Ward. &lt;/p&gt;&lt;p&gt;See &lt;a href="https://omnystudio.com/listener"&gt;omnystudio.com/listener&lt;/a&gt; for privacy information.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Deze week komt de vraag van Ward. &lt;/p&gt;&lt;p&gt;See &lt;a href="https://omnystudio.com/listener"&gt;omnystudio.com/listener&lt;/a&gt; for privacy information.&lt;/p&gt;</content:encoded>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:author>Qmusic</itunes:author>
+      <itunes:image href="https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/8d49070f-a16f-4d1d-bd1c-abb1007fad57/4e0fbe88-73a9-4cd4-bad2-abb10084c8fe/image.jpg?t=1588579411&amp;size=Large" />
+      <media:content url="https://traffic.omny.fm/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/8d49070f-a16f-4d1d-bd1c-abb1007fad57/4e0fbe88-73a9-4cd4-bad2-abb10084c8fe/audio.mp3?utm_source=Podcast&amp;in_playlist=a539d8fd-7e62-4090-a8ac-abb1007fad5b&amp;t=1588579451" type="audio/mpeg">
+        <media:player url="https://omny.fm/shows/waarom-daarom/waarom-worden-sommige-diertjes-in-een-eitje-gebore/embed?media=Audio" />
+      </media:content>
+      <media:content url="https://www.omnycontent.com/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/8d49070f-a16f-4d1d-bd1c-abb1007fad57/4e0fbe88-73a9-4cd4-bad2-abb10084c8fe/image.jpg?t=1588579411&amp;size=Large" type="image/jpeg" />
+      <guid isPermaLink="false">67dd9ee4246f4af1a1aca94af95969c3</guid>
+      <omny:clipId>4e0fbe88-73a9-4cd4-bad2-abb10084c8fe</omny:clipId>
+      <pubDate>Wed, 05 Dec 2018 14:38:33 +0000</pubDate>
+      <itunes:duration>388</itunes:duration>
+      <enclosure url="https://traffic.omny.fm/d/clips/c292b3ac-094e-4616-a956-a99800ed54e9/8d49070f-a16f-4d1d-bd1c-abb1007fad57/4e0fbe88-73a9-4cd4-bad2-abb10084c8fe/audio.mp3?utm_source=Podcast&amp;in_playlist=a539d8fd-7e62-4090-a8ac-abb1007fad5b&amp;t=1588579451" length="6277574" type="audio/mpeg" />
+      <link>https://omny.fm/shows/qmusicbe/waarom-worden-sommige-diertjes-in-een-eitje-gebore</link>
+    </item>
+  </channel></rss>
